@@ -1,0 +1,15 @@
+El Quijote,Novela,Santillana,Cervantes,false
+1984,Ciencia Ficción,Planeta,Orwell,false
+Harry Potter,Fantasía,Bloomsbury,Rowling,false
+El Principito,Infantil,Reynal,Saint-Exupéry,false
+Cien Años de Soledad,Realismo Mágico,Sudamericana,García Márquez,false
+Moby Dick,Aventura,Harper,Melville,false
+Drácula,Terror,Penguin,Bram Stoker,false
+Orgullo y Prejuicio,Romance,Penguin,Jane Austen,false
+Crimen y Castigo,Drama,Alianza,Dostoyevski,true
+El Hobbit,Fantasía,Minotauro,Tolkien,true
+Los Miserables,Histórico,Garnier Frères,Victor Hugo,false
+Don Juan Tenorio,Teatro,Espasa,José Zorrilla,false
+La Odisea,Épico,Alianza,Homero,false
+Fausto,Filosófico,Reclam,Goethe,false
+Hamlet,Tragedia,Oxford,Shakespeare,false
